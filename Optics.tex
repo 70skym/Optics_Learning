@@ -1,0 +1,167 @@
+\documentclass{ltjsarticle}
+\usepackage[left=15mm,right=15mm,top=18mm,bottom=22mm]{geometry}
+
+\usepackage{luatexja}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}   
+\usepackage{siunitx}
+
+
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesubsubsection}{\Alph{subsubsection}}
+
+\definecolor{navy}{RGB}{0,0,128}
+
+\AtBeginDocument{\Large}
+
+\titleformat{\section}
+  {\centering\color{navy}\normalfont\LARGE\bfseries}
+  {\thesection}{1em}{}
+
+\titleformat{\subsection}
+  {\centering\color{navy}\normalfont\LARGE\bfseries}
+  {\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+  {\raggedright\color{navy}\normalfont\LARGE\bfseries}
+  {\thesubsubsection}{1em}{}
+
+\newcommand{\navytitle}[1]{%
+  {\raggedright\color{navy}\normalfont\LARGE\bfseries #1\par}
+}
+
+\begin{document}
+\section{Acousto-Optics}
+\subsection{光と音の相互作用}
+\subsubsection{ビームのブラッグ回折}
+速度$v_s$，周波数$f$，波長$v_s/f$で媒質中をx軸方向に伝搬する音響平面波を考える．
+位置$x$，時間$t$におけるひずみ(相対変位)は，
+\begin{equation}
+\label{eq:ao:strain}
+  s(x,t) = S_0\cos(\Omega t - qx)
+\end{equation}
+とあらわされる．このとき，$S_0$は振幅，$\Omega = 2 \pi f$で，$q = 2\pi / \Lambda$は波数である．
+音響強度($W/m^2$)は，
+\begin{equation}
+\label{eq:ao:intensity}
+  I_{s} = \frac{1}{2} \rho v_s^3 S_0^2
+\end{equation}
+であらわされる．ここで，$\rho$は媒質の密度である．
+
+媒質は光学的に透明で，音波がない状態での屈折率は$n$とする．ひずみ$s(x,t)$は屈折率の摂動を生み出す．
+これは，ポッケルス効果に類似しており，
+\begin{equation}
+\label{eq:ao:deltan}
+  \Delta n(x,t) = - \frac{1}{2} p n^3 s(x,t)
+\end{equation}
+
+ここで，$p$は光学弾性定数(ひずみ光学係数)として知られる現象論的無次元係数である．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.6\textwidth]{ao1.png}
+  \caption{Bragg Diffraction}
+  \label{ao1}
+\end{figure}
+
+負の符号は正のひずみが屈折率の現象をもたらすことを示している．
+結果として，媒質は時間変化する波の形をした不均一な屈折率をもち，
+\begin{equation}
+\label{eq:ao:nxt}
+  n(x,t) = n - \Delta n_0 \cos(\Omega t - qx)
+\end{equation}
+とあらわされ，ここで振幅$n_0$は
+\begin{equation}
+\label{eq:ao:deltan0}
+  \Delta n_0 = \frac{1}{2} p n^3 S_0
+\end{equation}
+である．式\eqref{eq:ao:intensity}を式\eqref{eq:ao:deltan0}に代入すると，
+屈折率変化は音響強度の平方根に比例することがわかる．
+\begin{equation}
+\label{eq:ao:deltan_amp}
+  \Delta n_0 = \frac{1}{n} \sqrt{\frac{p^2 n^6}{2 \rho v_s^3} I_s}\Delta n_0 = \sqrt{\frac{1}{2} M I_s}
+\end{equation}
+ここで，$M$は屈折率変化を生み出す際の音波の効果を示す物質パラメータである．$M$は，その材料における
+音響光学効果の強さを表す性能指標である．
+
+例えば，高屈折率フリントであると
+$\rho=\SI{6.3e3}{\kilogram\per\meter\cubed}$，
+$v_s=\SI{3.1}{\kilo\meter\per\second}$，
+$n=1.92$，
+$p=0.25$
+であるため，
+$M=\SI{1.67e-14}{\meter\squared\per\watt}$
+となる．
+音響強度が
+$I_s=\SI{10}{\watt\per\centi\meter\squared}
+(=\SI{1.0e5}{\watt\per\meter\squared})$
+とすると，
+振幅 $\Delta n_0 = 2.89\times10^{-5}$
+の屈折率波が生成される．
+
+図\ref{ao2}に示す音響波に対して斜め入射する光波を考える．音響周波数$f$は通常光波の周波数$\nu$に比べ
+非常に小さいため，光と音の相互作用を考えるうえで，断熱的なアプローチが適用できる．この屈折率を静的な
+"凍った"状態の正弦関数
+\begin{equation}
+\label{eq:ao:nx}
+  n(x) = n - \Delta n_0 \cos(qx - \phi)
+\end{equation}
+として扱うことができる．$\phi$は定数位相である．この不均一な媒質からの反射波を求め，$\phi = \Omega t$と
+置くことで，時間の経過に伴う緩やかな変化を追跡する．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{ao2.png}
+  \caption{Reflections from lyaers of inhomogeneous medium}
+  \label{ao2}
+\end{figure}
+
+反射波の振幅を決定するため，媒質をx軸に直交する増分的な平面層に分割する．入射光波は各層で部分的にフレネル反射される．
+反射率が十分に小さいと仮定すると，ある層から透過した光波は，その媒質の次の相を通過する際におおよそ元の大きさを
+維持する．仮に，$\Delta r = (dr/dx) \Delta x$が位置$x$における増分$\Delta x$をもつ増分複素振幅反射率とすると，
+長さ$L$における合計の複素振幅反射率は．
+\begin{equation}
+\label{eq:ao:ref}
+    r = \int_{-L/2}^{L/2} e^{2ikx\sin\theta} \frac{dr}{dx} dx
+\end{equation}
+となる．位相因子$e^{2ikx\sin\theta}$が含まれるのは，位置$x$における反射波が距離$2x\sin\theta$だけ先行しており，
+これは位置$x=0$における反射波に対する位相シフト$2kx\sin\theta$に対応する．入射波と反射波の波数は変わらないとしている．
+
+式\eqref{eq:ao:nx}を用いると，
+\begin{equation}
+\label{eq:ao:drdx}
+  \frac{dr}{dx} = \frac{dr}{dn} \frac{dn}{dx} = \frac{dr}{dn} q \Delta n_0 \sin(qx - \phi)
+\end{equation}
+となる．ここで，$dr/dn$は反射に関するフレネル方程式から求められ，$x$に依存しない．
+式\eqref{eq:ao:drdx}を式\eqref{eq:ao:ref}に代入し，複素表記を用いると，
+\begin{equation}
+\label{eq:ao:r_comp}
+    r = \mathrm{j} r_0 e^{\mathrm{j}\phi} \frac{1}{L} \int_{-\frac{L}{2}}^{\frac{L}{2}} e^{\mathrm{j}(2k\sin\theta - q)x} dx - \mathrm{j} r_0 e^{-\mathrm{j}\phi} \frac{1}{L} \int_{-\frac{L}{2}}^{\frac{L}{2}} e^{\mathrm{j}(2k\sin\theta + q)x} dx
+\end{equation}
+ここで，
+\begin{equation}
+\label{eq:ao:r0}
+  r_0 = \frac{1}{2} q L \Delta n_0 \frac{dr}{dn} 
+\end{equation}
+である．\eqref{eq:ao:r_comp}の積分を行い，$\phi = \Omega t$と置くと，
+\begin{equation}
+\label{eq:ao:r_final}
+    r = r_{+} + r_{-}
+\end{equation}
+が得られる．ここで，
+\begin{equation}
+\label{eq:ao:r_pm}
+    r_{\pm} = \mathrm{j} r_0 e^{\pm \mathrm{j} \Omega t} \mathrm{sinc}\left[\frac{(2k\sin\theta \mp q)L}{2}\right]
+\end{equation}
+である．$r_{+}$および$r_{-}$はそれぞれ上シフト反射と下シフト反射と呼ばれる．上シフト反射$r_{+}$は$2k\sin\theta = q$で最大となり，
+下シフト反射波$r_{-}$は$2k\sin\theta = -q$で最大となる．仮に$L$が十分に大きいとすると，これらの最大はシャープになり，
+$\theta = \pm \sin^{-1}(q/2k)$からの微小な偏差でも対応する項は無視できるほど小さくなる．したがって，2つの項のうち一度に重要なのは
+一方のみとなる．まず，上シフト反射$2k\sin\theta \approx q$について考える．\\
+\\
+\\
+\navytitle{ブラッグ条件}
+
+\end{document}
