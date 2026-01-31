@@ -62,9 +62,9 @@
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=0.6\textwidth]{ao1.png}
+  \includegraphics[width=0.6\textwidth]{ao19_0_3.png}
   \caption{Bragg Diffraction}
-  \label{ao1}
+  \label{ao19_0_3}
 \end{figure}
 
 負の符号は正のひずみが屈折率の現象をもたらすことを示している．
@@ -84,7 +84,7 @@
 \label{eq:ao:deltan_amp}
   \Delta n_0 = \frac{1}{n} \sqrt{\frac{p^2 n^6}{2 \rho v_s^3} I_s}\Delta n_0 = \sqrt{\frac{1}{2} M I_s}
 \end{equation}
-ここで，$M$は屈折率変化を生み出す際の音波の効果を示す物質パラメータである．$M$は，その材料における
+ここで，$M$は屈折率変化を生み出す際の音波の効果を示す物質パラメータである．$M$の数値は，その材料における
 音響光学効果の強さを表す性能指標である．
 
 例えば，高屈折率フリントであると
@@ -102,7 +102,7 @@ $I_s=\SI{10}{\watt\per\centi\meter\squared}
 振幅 $\Delta n_0 = 2.89\times10^{-5}$
 の屈折率波が生成される．
 
-図\ref{ao2}に示す音響波に対して斜め入射する光波を考える．音響周波数$f$は通常光波の周波数$\nu$に比べ
+図\ref{ao19_1_1}に示す音響波に対して斜め入射する光波を考える．音響周波数$f$は通常光波の周波数$\nu$に比べ
 非常に小さいため，光と音の相互作用を考えるうえで，断熱的なアプローチが適用できる．この屈折率を静的な
 "凍った"状態の正弦関数
 \begin{equation}
@@ -114,9 +114,9 @@ $I_s=\SI{10}{\watt\per\centi\meter\squared}
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=0.8\textwidth]{ao2.png}
+  \includegraphics[width=0.8\textwidth]{ao19_1_1.png}
   \caption{Reflections from lyaers of inhomogeneous medium}
-  \label{ao2}
+  \label{ao19_1_1}
 \end{figure}
 
 反射波の振幅を決定するため，媒質をx軸に直交する増分的な平面層に分割する．入射光波は各層で部分的にフレネル反射される．
@@ -156,12 +156,111 @@ $I_s=\SI{10}{\watt\per\centi\meter\squared}
 \label{eq:ao:r_pm}
     r_{\pm} = \mathrm{j} r_0 e^{\pm \mathrm{j} \Omega t} \mathrm{sinc}\left[\frac{(2k\sin\theta \mp q)L}{2}\right]
 \end{equation}
-である．$r_{+}$および$r_{-}$はそれぞれ上シフト反射と下シフト反射と呼ばれる．上シフト反射$r_{+}$は$2k\sin\theta = q$で最大となり，
+である．ここで，$\mathrm{sinc} (x) = \sin (\pi x) / (\pi x)$である．
+$r_{+}$および$r_{-}$はそれぞれ上シフト反射と下シフト反射と呼ばれる．上シフト反射$r_{+}$は$2k\sin\theta = q$で最大となり，
 下シフト反射波$r_{-}$は$2k\sin\theta = -q$で最大となる．仮に$L$が十分に大きいとすると，これらの最大はシャープになり，
 $\theta = \pm \sin^{-1}(q/2k)$からの微小な偏差でも対応する項は無視できるほど小さくなる．したがって，2つの項のうち一度に重要なのは
 一方のみとなる．まず，上シフト反射$2k\sin\theta \approx q$について考える．\\
 \\
 \\
 \navytitle{ブラッグ条件}
+式\eqref{eq:ao:r_pm}のsinc関数は引数が0の時に最大値となる．つまり，$q=2k\sin\theta$のとき最大となる．
+これは，$\theta=\theta_B$であり，$\theta_B=\sin^{-1}(q/2k)$はブラッグ角である．$q=2\pi/\Lambda$，$k=2\pi/\lambda$であるため，
+\begin{equation}
+\label{eq:ao:bragg}
+  \sin\theta_B = \frac{\lambda}{2\Lambda}
+\end{equation}
+となる．ブラッグ角は音響波長$\Lambda$で分離された面からの増分反射が強め合いを生じさせるための角度である.
+ブラッグ条件は音波の波数と光波の波数の間のシンプルな関係としても記述できる．仮に，$\mathbf{q} = (q, 0, 0)$，$\mathbf{k} = (-k\sin\theta, 0, k\cos\theta)$，$\mathbf{k_r} = (k\sin\theta, 0, k\cos\theta)$
+が音波，入射波，反射波の波数を構成するとき，条件$q = 2k\sin\theta_B$はベクトルの関係
+\begin{equation}
+\label{eq:ao:bragg_vector}
+  \mathbf{k_r} = \mathbf{k} + \mathbf{q}
+\end{equation}
+に等しい(Fig.\ref{ao19_1_2})．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{ao19_1_2.png}
+  \caption{The Bragg condition $\sin\theta_\text{B}=q/2k$ is equivalent to the vector relation $\mathbf{k_r}=\mathbf{k}+\mathbf{q}$}
+  \label{ao19_1_2}
+\end{figure}
+
+\navytitle{ブラッグ条件における許容差}
+$\sin \theta - \sin \theta_\mathrm{B} = \lambda / 2 L$のとき，sinc関数は初めて0になり，複素反射率は消える．$\theta_\mathrm{B}$は通常非常に小さく，$\sin \theta \approx \theta$であり，
+反射率は$\theta -  \theta_\mathrm{B} \approx \lambda / 2L$のブラッグからの角度偏差で消える．$L$は通常$lambda$より非常に大きいため，ブラッグ角からの少しの偏差は，急激な反射率の減少は音波による
+増分反射成分間の破壊的干渉の結果としてもたらされる．
+
+\navytitle{ドップラーシフト}
+式\eqref{eq:ao:r_pm}によると，複素反射率$r_{+}$は時間に依存する位相因子$e^{\mathrm{j}\Omega t}$に比例する．
+入射波の角周波数は$\omega$であるため$[\mathrm{i.e.,}~E \propto \exp(j \omega t)]$，反射波$E_\mathrm{r} = r_{+} E \propto \exp[j(\omega + \Omega)t]$の角周波数は
+\begin{equation}
+\label{eq:ao:omega_r}
+  \omega_\mathrm{r} = \omega + \Omega
+\end{equation}
+となる．したがって，この反射のプロセスは音波の周波数に等しい周波数シフトを伴う．これはほとんどドップラーシフトと同等に考えられる．入射光は$v_\mathrm{s}$で動く表面から反射する．
+このドップラーシフトの角周波数は$\omega_\mathrm{r} = \omega(1 + 2 v_\mathrm{s} \sin \theta / c)$となる．ここで，$v_\mathrm{s} \sin \theta$は入射波と反射波の方向におけるこれらの表面の
+速度成分である．$\sin \theta = \lambda / 2 \Lambda$，$v_\mathrm{s} = \Lambda\Omega/2\pi$，$c ~ \lambda\omega / 2\pi$の関係を用いると，式\eqref{eq:ao:omega_r}が得られる．
+$\Omega \ll \omega$より，反射前後での周波数はほとんど変わらないため，2光波の波長はほとんど同じである．これより，式\eqref{eq:ao:ref}を求める際に，入射波と反射波の波数が変わらないと仮定したことに注意する必要がある．
+
+\section{Acousto-Optic Devices}
+\navytitle{変調器}
+ブラッグセルにおいて，音波強度が十分に小さい場合，反射光の強度は音波強度に比例する．電気的にコントロールする音響トランスデューサーを使うと反射光の強度は比例的に変化させられる．このデバイスは，
+光波の線形アナログ変調器として使うことができる．
+
+しかし，音波の強度が上がるとサチュレーションが起こり，ほとんど完全な反射が可能となる．変調器はその後，光学スウィッチとして機能し，音をオン/オフすることで
+反射光と透過光のオン/オフを切り替える．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{ao19_2_1.png}
+  \caption{(a)An acousto-optic modulator. The intensity of the reflected light is proportional to the intensity of sound. (b) An acousto-optic switch}
+  \label{ao19_2_1}
+\end{figure}
+
+\navytitle{変調帯域}
+変調器の帯域は効果的に変調がかかる最大の周波数である．周波数が$f_\mathrm{0}$の音波の振幅が振幅変調により，信号の帯域$B$で変化するとき，音波はすでに単一周波数の調和関数でない．
+この成分は中心周波数$f_\mathrm{0}$で帯域$f_\mathrm{0} \pm B$内に周波数成分を持つ．単色光の光波が複数周波数の音響波と相互作用するとき，音響光変調器によって扱える最大の$B$の値はどうなるか？
+入射光波と音響波が平面波のとき，音響周波数$f$はブラッグ角
+\begin{equation}
+\label{eq:ao:bragg_angle}
+  \theta = \sin^{-1}\frac{\lambda}{2 \Lambda} = \sin^{-1}\frac{\lambda f}{2 v_\mathrm{s}} \approx \frac{\lambda}{2 v_\mathrm{s}} f
+\end{equation}
+に対応する (小角近似)． 入射角$\theta$が一定の場合，波長$\lambda$の入射する単色光平面波は，Fig.\eqref{ao19_2_3}に示すように，音響波の調和成分のうち，周波数$f$が\eqref{eq:ao:bragg_angle}を満たす成分とだけ相互作用する．
+そのため，反射波は周波数$\nu + f$の単色となる．音波は変調されるが，反射光波は変調されない．明らかに，この理想的な状況で変調器の帯域は0となる(帯域幅が広がった音波のうち，ある成分だけが反射光に寄与し，他の成分は寄与しないため)．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{ao19_2_3.png}
+  \caption{Interaction of an optical plane wave with a modulated (multiple-frequency) acoustic wave. Only the frequency component of sound reflects the light wave. The reflected wave is monochromatic and not modulated.}
+  \label{ao19_2_3}
+\end{figure}
+
+帯域幅$B$の変調を達成するためには，帯域$f_\mathrm{0} \pm B$内のすべての音響周波数成分が入射光波と相互作用する必要がある．そのため，より許容できる状況が必要である．仮に，入射光波が幅$D$のビームで，角度分散が$\delta \theta = \lambda / D$
+であるとする．そして，変調音波が平面波と仮定する．すると，音の各周波数成分は、適合するブラッグ角を持つ光学的平面波と相互作用する (Fig.\ref{ao19_2_4})。周波数帯域$f_\mathrm{0} \pm B$は光波ビームの角度分散
+\begin{equation}
+\label{eq:ao:bandwidth}
+  \delta \theta = \frac{(2 \pi / v_\mathrm{s})B}{2 \pi / \lambda} = \frac{\lambda B}{v_\mathrm{s}}  
+\end{equation}
+に相当する．そのため，変調器の帯域は
+\begin{equation}
+\label{eq:ao:mod_bandwidth}
+  B = \frac{v_\mathrm{s}}{\lambda} \delta \theta = \frac{v_\mathrm{s}}{\lambda} \frac{\lambda}{D} = \frac{v_\mathrm{s}}{D} 
+\end{equation}
+
+\begin{equation}
+\label{eq:ao:mod_bandwidth_final}
+  B = \frac{1}{\mathbf{T}}, \quad \mathbf{T} = \frac{D}{v_\mathrm{s}}
+\end{equation}
+である．ここで，$\mathbf{T}$は音波がビーム幅$D$を通過するのに要する時間である．光と音の相互作用領域内の全点において音波の振幅を変えるには時間Tを要し、変調の最大周波数は1/T Hzとなるため，これは予想通りの結果である．
+変調器の帯域幅を増加させたい場合は，光波ビームを小さな領域にフォーカスさせる必要がある．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{ao19_2_4.png}
+  \caption{Interaction of an optical beam of angular divergence $\delta\theta$ with an acoustic plane wave of frequency in the band $f_0 \pm B$. There are many parallel $q$ vectors of different lengths each matching a direction of textwidth
+  incident light.}
+  \label{ao19_2_4}
+\end{figure}
 
 \end{document}

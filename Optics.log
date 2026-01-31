@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2026.1.28)  30 JAN 2026 01:34
+This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2026.1.28)  31 JAN 2026 23:30
  restricted system commands enabled.
 **c:/Users/Owner/Documents/work/Optics/Optics
 (c:/Users/Owner/Documents/work/Optics/Optics.tex
@@ -648,10 +648,10 @@ LaTeX Font Info:    Trying to load font information for U+msb on input line 40.
  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-<ao1.png, id=1, 448.95pt x 404.055pt>
-File: ao1.png Graphic file (type png)
-<use ao1.png>
-Package luatex.def Info: ao1.png  used on input line 65.
+<ao19_0_3.png, id=1, 448.95pt x 404.055pt>
+File: ao19_0_3.png Graphic file (type png)
+<use ao19_0_3.png>
+Package luatex.def Info: ao19_0_3.png  used on input line 65.
 (luatex.def)             Requested size: 307.2929pt x 276.56638pt.
 (load cache: extra_lmroman9-regular.luc)
 LaTeX Font Info:    Font shape `JT3/mc/m/n' will be
@@ -662,19 +662,71 @@ LaTeX Font Info:    Font shape `JY3/mc/m/n' will be
 
 [1
 
-{c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}<./ao1.png>]
-<ao2.png, id=19, 692.697pt x 336.165pt>
-File: ao2.png Graphic file (type png)
-<use ao2.png>
-Package luatex.def Info: ao2.png  used on input line 117.
+{c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}<./ao19_0_3.png>]
+<ao19_1_1.png, id=19, 692.697pt x 336.165pt>
+File: ao19_1_1.png Graphic file (type png)
+<use ao19_1_1.png>
+Package luatex.def Info: ao19_1_1.png  used on input line 117.
 (luatex.def)             Requested size: 409.72125pt x 198.8383pt.
 
 
-[2<./ao2.png>]
+[2<./ao19_1_1.png>]
 
 [3]
+LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
+(Font)              scaled to size 13.31586pt on input line 174.
+LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
+(Font)              scaled to size 9.24713pt on input line 174.
+LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
+(Font)              scaled to size 6.47299pt on input line 174.
+<ao19_1_2.png, id=30, 815.994pt x 403.836pt>
+File: ao19_1_2.png Graphic file (type png)
+<use ao19_1_2.png>
+Package luatex.def Info: ao19_1_2.png  used on input line 184.
+(luatex.def)             Requested size: 409.72125pt x 202.77402pt.
+LaTeX Font Info:    Font shape `JY3/mc/m/n' will be
+(Font)              scaled to size 5.54828pt on input line 185.
+LaTeX Font Info:    Font shape `JY3/mc/m/n' will be
+(Font)              scaled to size 4.62357pt on input line 185.
+LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
+(Font)              scaled to size 8.32242pt on input line 185.
+LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
+(Font)              scaled to size 5.54828pt on input line 185.
+LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
+(Font)              scaled to size 4.62357pt on input line 185.
+(load cache: extra_lmroman6-regular.luc)
+LaTeX Font Info:    Font shape `JT3/mc/m/n' will be
+(Font)              scaled to size 5.54828pt on input line 185.
+(load cache: extra_lmroman5-regular.luc)
+LaTeX Font Info:    Font shape `JT3/mc/m/n' will be
+(Font)              scaled to size 4.62357pt on input line 185.
 
-[4] (./Optics.aux)
+
+[4<./ao19_1_2.png>]
+<ao19_2_1.png, id=42, 887.169pt x 400.113pt>
+File: ao19_2_1.png Graphic file (type png)
+<use ao19_2_1.png>
+Package luatex.def Info: ao19_2_1.png  used on input line 216.
+(luatex.def)             Requested size: 409.72125pt x 184.78073pt.
+
+
+[5<./ao19_2_1.png>]
+<ao19_2_3.png, id=47, 625.683pt x 343.392pt>
+File: ao19_2_3.png Graphic file (type png)
+<use ao19_2_3.png>
+Package luatex.def Info: ao19_2_3.png  used on input line 234.
+(luatex.def)             Requested size: 409.72125pt x 224.87361pt.
+
+
+[6<./ao19_2_3.png>]
+<ao19_2_4.png, id=52, 926.37pt x 400.113pt>
+File: ao19_2_4.png Graphic file (type png)
+<use ao19_2_4.png>
+Package luatex.def Info: ao19_2_4.png  used on input line 260.
+(luatex.def)             Requested size: 409.72125pt x 176.96605pt.
+
+
+[7<./ao19_2_4.png>] (./Optics.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -682,19 +734,19 @@ L3 programming layer <2025-01-18>
 )
 
 Here is how much of LuaTeX's memory you used:
- 9332 strings out of 475506
+ 9414 strings out of 475506
  125244,662416 words of node,token memory allocated
- 1660 words of node memory still in use:
-   10 hlist, 2 vlist, 5 rule, 2 glue, 4 kern, 1 glyph, 476 attribute, 57 glue_spec, 54 attribute_list, 1 write, 13 user_defined nodes
-   avail lists: 1:22,2:27111,3:203,4:119,5:218,6:22,7:3217,8:74,9:1470,10:38,11:12
- 32159 multiletter control sequences out of 65536+600000
- 46 fonts using 29107287 bytes
+ 2026 words of node memory still in use:
+   10 hlist, 2 vlist, 5 rule, 2 glue, 4 kern, 1 glyph, 643 attribute, 57 glue_spec, 70 attribute_list, 1 write, 13 user_defined nodes
+   avail lists: 1:22,2:30612,3:211,4:125,5:224,6:22,7:3312,8:74,9:1491,10:38,11:44
+ 32233 multiletter control sequences out of 65536+600000
+ 80 fonts using 61129007 bytes
  125i,6n,128p,1947b,550s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman10-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman9-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/haranoaji/HaranoAjiMincho-Regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/haranoaji/HaranoAjiGothic-Medium.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman12-bold.otf><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on Optics.pdf (4 pages, 379309 bytes).
+<c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman6-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman10-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman9-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/haranoaji/HaranoAjiMincho-Regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/haranoaji/HaranoAjiGothic-Medium.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman12-bold.otf><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx6.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb>
+Output written on Optics.pdf (7 pages, 988499 bytes).
 
-PDF statistics: 95 PDF objects out of 1000 (max. 8388607)
- 58 compressed objects within 1 object stream
+PDF statistics: 151 PDF objects out of 1000 (max. 8388607)
+ 92 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 
