@@ -34,6 +34,230 @@
 }
 
 \begin{document}
+\section{Diffraction-optics}
+\subsection{ホイヘンス-フレネルの原理}
+ホイヘンスによって考えられた波面の伝搬のモデルについて考える．Fig.\ref{df1}に示すように，光源$S$から出た光波は時刻$t$において$\Sigma$であらわされる波面を持つものとする．
+次の瞬間の光波の伝搬は，$\Sigma$上の各点$P_1，P_2，...$が2次光源となり，それぞれの点から小波面$\sigma_1，\sigma_2，...$が広がり，これらの小波面が合成されてその包絡面に相当する$\Sigma'$が生じる．
+つまり，$\Sigma$からの光を考えるうえでもとの光源の位置Sは不要であり，$\Sigma$を遮る物体があっても裏側へわずかな光波が回り込む可能性も考えられる．ホイヘンスは光波が次々と作用して空間を伝搬していく
+メカニズムを明らかにしたが，波動の位相については考えなかった．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Diffraction-optics/df1.png}
+  \caption{Huygens-Fresnel principle}
+  \label{df1}
+\end{figure}
+
+フレネルはこのモデルに波動の位相を考慮し，干渉の概念を導入した．すなわち，光波を正弦波と考え，$\Sigma$の上に分布する二次光源$P_1，P_2，...$の位相は，$\Sigma$の振動と同一になると仮定し，$\Sigma'$上の各点1点
+Qにおける波動は$P_1，P_2，...$から到達する波動の総和(干渉)によって決まると考えた．このとき，振幅は光路$r_i=\overline{P_iQ}$に逆比例し，位相は$r_i$に比例する遅れ$kr_i$を伴う．これをホイヘンス-フレネルの原理という．
+交代する方向の波面$\Sigma''$の可能性を否定するために$\Sigma$の法線と$\overline{P_iQ}$のなす角$\chi$によって決まる傾斜係数$K(\chi)$を導入し，$\chi=0$では$K(\chi)=1$，$|\chi| \leq \pi / 2$のとき$K(\chi)=0$とみなされものと考えた．
+
+このホイヘンス-フレネルの原理によると，$\Sigma$上の小面積$dS$における波動の振幅を$A$とおくと，$Q$における波動$U(Q)$は
+\begin{equation}
+  U(Q) = \int_{\Sigma} A K(\chi) \frac{e^{ikr}}{r} dS
+\end{equation}
+の形で計算できることがわかる．
+
+\subsection{キルヒホッフの回折積分}
+ホイヘンス-フレネルの原理で回折計算が可能になったが，この計算は観測点と光源の間にある一つの面上の各点から出る2次波の重ね合わせであることから，キルヒホッフは1つの閉曲面で囲まれた1点における波動方程式の解を求める
+ための近似的な方法と考え，さらに厳密な取り扱いを試みた．
+
+Fig.\ref{df2}に示す系でグリーンの定理を考える．仮に任意の2つのスカラー点関数$U$，$V$が連続性と可積分性を備える場合，以下の等式が成り立つ．
+\begin{equation}
+  \label{eq:greens_theorem}
+  \iiint_{V} (U \nabla^2 V - V \nabla^2 U) dV = \iint_{S} \left(U \frac{\partial V}{\partial n} - V \frac{\partial U}{\partial n}\right) dS
+\end{equation}
+左辺は体積$V$における積分値，右辺は任意の閉領域$S$における積分値である．とくに，$U$と$V$が波動関数であり，ヘルムホルツ方程式を満たすなら
+\begin{equation}
+  \label{eq:wave_equation1}
+  (\nabla^2 + k^2)U = 0
+\end{equation}
+\begin{equation}
+  \label{eq:wave_equation2}
+  (\nabla^2 + k^2)V = 0
+\end{equation}
+が成り立つ．これにより，式\eqref{eq:greens_theorem}の左辺は0となる．
+つまり，
+\begin{equation}
+  \label{eq:greens_theorem2}
+  \iint_{S} \left(U \frac{\partial V}{\partial n} - V \frac{\partial U}{\partial n}\right) dS = 0
+\end{equation}
+が成り立つ．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.6\textwidth]{Diffraction-optics/df2.png}
+  \caption{Surface of integration for providing the Kirchhoff integral theorem.}
+  \label{df2}
+\end{figure}
+
+続いて，$V$が波動関数
+\begin{equation}
+  \label{eq:wave_equation3}
+  V = \frac{e^{ikr}}{r}
+\end{equation}
+を満たすとする．この関数は点Pへ収束する球面波を示す．Vは点Pで無限に発散するため，グリーンの定理の前提条件を満たさない．そのため，積分からこの領域を取り除く必要がある．
+この小球において，$r=\rho$，$\partial / \partial n = -\partial / \partial r$である．そのため，式\eqref{eq:greens_theorem2}は
+\begin{equation}
+  \label{eq:greens_theorem3}
+  \iint \left(U \frac{\partial}{\partial n} \left(\frac{e^{ikr}}{r}\right) - \frac{e^{ikr}}{r} \frac{\partial U}{\partial n}\right) dS - \iint \left(U \frac{\partial}{\partial n} \left(\frac{e^{ikr}}{r}\right) - \frac{e^{ikr}}{r} \frac{\partial U}{\partial n}\right)_{r=\rho} \rho^2 d \Omega = 0
+\end{equation}
+となる．ここで，$d\Omega$は$P$を中心とする球面上の微小立体角である．$\rho^2 d \Omega$は対応する領域である．
+\begin{equation}
+  \label{eq:greens_theorem4}
+  \frac{\partial}{\partial n} \left( \frac{e^{ikr}}{r} \right) = \frac{e^{ikr}}{r} \left(ik - \frac{1}{r} \right)
+\end{equation}
+
+式\eqref{eq:greens_theorem4}より，小球面上では法線方向微分は半径方向微分に等しく，
+$r=\rho$ とおくと次式を得る：
+\begin{equation}
+  \left.
+  \frac{\partial}{\partial n}\left(\frac{e^{ikr}}{r}\right)
+  \right|_{r=\rho}
+  =
+  e^{ik\rho}\left(\frac{ik}{\rho}-\frac{1}{\rho^{2}}\right).
+\end{equation}
+
+ここで，小球面の面素は $dS=\rho^{2}d\Omega$ と書けるため，小球面上の積分は
+\begin{equation}
+  \iint_{r=\rho}
+  U\,
+  \frac{\partial}{\partial n}\left(\frac{e^{ikr}}{r}\right)
+  \rho^{2}\,d\Omega
+  =
+  \iint_{r=\rho}
+  U\,e^{ik\rho}\left(ik\rho-1\right)\,d\Omega
+\end{equation}
+と変形できる。
+
+$\rho\to0$ の極限を考えると，指数関数および $U$ の連続性より
+$e^{ik\rho}\to1$，$ik\rho\to0$，$U(\mathbf r')\to U(P)$ が成り立つ。
+したがって，上式は
+\begin{equation}
+  \lim_{\rho\to0}
+  \iint_{r=\rho}
+  U\,e^{ik\rho}\left(ik\rho-1\right)\,d\Omega
+  =
+  -\,U(P)\iint_{\Omega} d\Omega
+\end{equation}
+となる。
+
+球全体にわたる立体角積分は
+\begin{equation}
+  \iint_{\Omega} d\Omega = 4\pi
+\end{equation}
+であるから，最終的に
+\begin{equation}
+  \label{eq:greens_theorem5}
+  \lim_{\rho\to0}
+  \iint_{r=\rho}
+  U\,
+  \frac{\partial}{\partial n}\left(\frac{e^{ikr}}{r}\right)
+  \rho^{2}\,d\Omega
+  =
+  -4\pi\,U(P)
+\end{equation}
+を得る。
+これより，式\eqref{eq:greens_theorem3}と式\eqref{eq:greens_theorem5}より，$U(P)$は
+\begin{equation}
+  U(P) = - \frac{1}{4\pi} \iint \left(U \frac{\partial}{\partial n} \left(\frac{e^{ikr}}{r}\right) - \frac{e^{ikr}}{r} \frac{\partial U}{\partial n}\right) dS
+\end{equation}
+と表される．
+
+この方程式はキルヒホッフ積分理論として知られ，任意の閉曲面内の任意の点$P$におけるスカラー波動関数の値と，その曲面における波動関数の値を関連付けるものである．
+キルヒホッフの定理を回折に適用するとき，波動関数$U$は「光学的擾乱 (optical disturbance)」と呼ばれる．$U$はスカラー量なので，本来ベクトル量である電磁場は厳密には表されない．
+しかし，「スカラー近似」と呼ばれる近似の下では，$|U^2|$をその点の照度の強さを表す目安の量として扱ってもよい．この近似は偏光を気にしない，観測が強度分布中心，開口が波長より大きい近似など
+の条件でよく当たる．より厳密な回折理論を考える際には偏光効果等を考慮する必要がある．
+
+
+\subsection{フレネル-キルヒホッフの定理}
+キルヒホッフ積分定理を一般的な回折の問題に適用することを考える(Fig.\ref{df3})．回折は，不透明な任意の形状の開口によって生まれる．このパーティションは，光源と受信点を分ける．
+ここから，光源Sから受信部Pへ到達する光学擾乱を求めていく．キルヒホッフ積分定理を適用するとき，図に示すように受信点を囲み，開口部を含むような積分の曲面を決める．
+ここで，2つのシンプルな仮説を設ける．
+
+\begin{itemize}
+  \item[(1)]
+  波動関数 $U$ およびその勾配は，開口部以外（遮蔽板上）では非常に小さく，
+  境界積分の値にほとんど寄与しないと仮定する。
+
+  \item[(2)]
+  開口部における波動関数 $U$ およびその法線方向勾配は，
+  パーティション（遮蔽物）が存在しても，
+  それが存在しない場合（マスクがかかっていない場合）の入射波と同一であると仮定する。
+\end{itemize}
+
+
+これらの仮定の妥当性について，かなりの議論の余地があるものの，結果は概して実験的観測とよく一致している．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.6\textwidth]{Diffraction-optics/df3.png}
+  \caption{Geometry for the Fresnel-Kirochhoff formula.}
+  \label{df3}
+\end{figure}
+
+開口部上の位置を光源Sに対する相対位置として$r'$として表すならば，開口部における波動関数は次の式で与えられる．
+\begin{equation}
+  U = U_0 \frac{e^{i(kr'-\omega t)}}{r'}
+\end{equation}
+
+これはSから外向きに伝搬する球面単色光波である．キルヒホッフの回折積分は
+\begin{equation}
+  \label{eq:fresnel_kirchhoff}
+  U(P) = - \frac{1}{4\pi} \iint \left(U \frac{\partial}{\partial n} \left(\frac{e^{ikr}}{r}\right) - \frac{e^{ikr}}{r} \frac{\partial U}{\partial n}\right) dS
+\end{equation}
+で与えられる．ここで，積分は開口部のみで行われる．
+
+被積分関数に示される演算は以下のように行われる．
+\begin{equation}
+  \label{eq:grad_n_r}
+  \frac{\partial}{\partial n} \left(\frac{e^{ikr}}{r} \right) = \cos (\mathbf{n}, \mathbf{r}) \frac{\partial}{\partial r} \frac{e^{ikr}}{r} = \cos(\mathbf{n}, \mathbf{r})\left(\frac{ike^{ikr}}{r} - \frac{e^{ikr}}{r^2} \right)
+\end{equation}
+
+\begin{equation}
+  \label{eq:grad_n_r_prime}
+  \frac{\partial}{\partial n} \left(\frac{e^{ikr'}}{r'} \right) = \cos (\mathbf{n}, \mathbf{r'}) \frac{\partial}{\partial r'} \frac{e^{ikr'}}{r'} = \cos(\mathbf{n}, \mathbf{r'})\left(\frac{ike^{ikr'}}{r'} - \frac{e^{ikr'}}{r'^2} \right)
+\end{equation}
+ここで，$(\mathbf{n}, \mathbf{r})$と$(\mathbf{n}, \mathbf{r'})$はベクトルと積分曲面の法線の間の角である．式\eqref{eq:grad_n_r}と式\eqref{eq:grad_n_r_prime}において，2つ目の項は$r$と$r'$が光波長に比べ十分大きい場合，無視できる．
+結果的に式\eqref{eq:fresnel_kirchhoff}は，
+\begin{equation}
+  U(P) = - \frac{ikU_0e^{-i \omega t}}{4\pi} \iint \frac{e^{ik(r+r')}}{rr'} [\cos(\mathbf{n, r})-\cos(\mathbf{n, r'})] dS
+\end{equation}
+となる．
+
+この式はフレネル-キルヒホッフの回折積分として知られ，実質的にはホイヘンスの原理の数学的な説明になる．この方法は，Fig.\ref{df4}に示すような，光源が対象的に位置された円形開口部に適用することで最も容易に理解できる．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.6\textwidth]{Diffraction-optics/df4.png}
+  \caption{Diagram to show how Huygens' principle follows from the Kirchhoff integral formula.}
+  \label{df4}
+\end{figure}
+
+積分面は開口によって境界付けられた球面キャップとして取られる．$r'$が定数のとき$\cos({\mathbf{n}, \mathbf{r'}})$は定数となり，$\cos(\mathbf{n, r'})=-1$とする場合，フレネル-キルヒホッフの積分定理は
+\begin{equation}
+  U(P) = - \frac{ik}{4\pi} \iint \frac{U_s e^{i(kr-\omega t)}}{r} [\cos(\mathbf{n, r})+1] dS
+\end{equation}
+となる．ここで，
+\begin{equation}
+  \label{eq:U_s}
+  U_s = U_0 \frac{e^{ikr'}}{r'}.
+\end{equation}
+式\eqref{eq:U_s}については，開口部での第一波の入射光の複素振幅というシンプルな解釈ができる．この第一波の各ds成分が第二波
+\begin{equation}
+  \frac{U_s e^{i(kr-\omega t)}}{r} dS
+\end{equation}
+を生み出す．受信点Pにおける光学擾乱は各微小面積からの第二波の総和で得られる．しかし，総和において，$\cos (\mathbf{n}, \mathbf{r}) - \cos (\mathbf{n}, \mathbf{r'})$は傾斜係数として考慮する必要がある．
+議論のケースでは，$\cos(\mathbf{n}, \mathbf{r'}) = -1$であるため，傾斜係数は$\cos (\mathbf{n}, \mathbf{r}) + 1$となる．$\cos(\mathbf{n}, \mathbf{r})=1$をとる進行方向では，傾斜係数は2となり最大値となる．
+
+\begin{equation}
+  U(P) = \iint \frac{U_s}{i\lambda r}e^{i(kr-\omega t)} dS
+\end{equation}
+  一方で，$\cos(\mathbf{n}, \mathbf{r})=-1$をとる方向では，傾斜係数は0となり，第二波が打ち消し合う．これが，なぜ元の波面から後ろ向きの波面が生まれないかの説明になる．ホイヘンスの原理では，傾斜係数を含まず，
+後退波を考慮していなかったが，フレネル-キルヒホッフの積分定理は，この傾斜係数を含むことで，後退波を打ち消すことを示している．係数$-i$の存在が第一波に対する90度位相シフトした回折波を意味し，この要素もホイヘンスの原理
+には含まれていなかった．
+
+
 \section{Acousto-Optics}
 \subsection{光と音の相互作用}
 \subsubsection{ビームのブラッグ回折}
@@ -62,7 +286,7 @@
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=0.6\textwidth]{ao19_0_3.png}
+  \includegraphics[width=0.6\textwidth]{Acousto-opics/ao19_0_3.png}
   \caption{Bragg Diffraction}
   \label{ao19_0_3}
 \end{figure}
@@ -114,7 +338,7 @@ $I_s=\SI{10}{\watt\per\centi\meter\squared}
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=0.8\textwidth]{ao19_1_1.png}
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_1_1.png}
   \caption{Reflections from lyaers of inhomogeneous medium}
   \label{ao19_1_1}
 \end{figure}
@@ -181,7 +405,7 @@ $\theta = \pm \sin^{-1}(q/2k)$からの微小な偏差でも対応する項は�
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=0.8\textwidth]{ao19_1_2.png}
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_1_2.png}
   \caption{The Bragg condition $\sin\theta_\text{B}=q/2k$ is equivalent to the vector relation $\mathbf{k_r}=\mathbf{k}+\mathbf{q}$}
   \label{ao19_1_2}
 \end{figure}
@@ -203,8 +427,96 @@ $\sin \theta - \sin \theta_\mathrm{B} = \lambda / 2 L$のとき，sinc関数は�
 速度成分である．$\sin \theta = \lambda / 2 \Lambda$，$v_\mathrm{s} = \Lambda\Omega/2\pi$，$c ~ \lambda\omega / 2\pi$の関係を用いると，式\eqref{eq:ao:omega_r}が得られる．
 $\Omega \ll \omega$より，反射前後での周波数はほとんど変わらないため，2光波の波長はほとんど同じである．これより，式\eqref{eq:ao:ref}を求める際に，入射波と反射波の波数が変わらないと仮定したことに注意する必要がある．
 
+\navytitle{ピーク反射率}
+反射率$R=|r_{+}|^20$は，入射波と反射波の比である．ブラッグ角$\theta = \theta_\mathrm{B}$では，$R=r_0^2$となる．式\eqref{eq:ao:r0}を式\eqref{eq:ao:r_pm}に代入すると，
+\begin{equation}
+\label{eq:ao:peakR}
+  R = \frac{1}{4} q^2 L^2 \Delta n_0^2 \left|\frac{dr}{dn}\right|^2
+\end{equation}
+となる．
+
+微分$dr/dn$は，隣接する二つの層間の増分屈折率変化$\Delta n$を用いて増分複素振幅反射率$\Delta r$を決定するために，フレネル方程式から求められる.
+直交偏光の場合，x偏光に関する反射率，透過率はそれぞれ
+\begin{equation}
+\label{eq:ao:r_s}
+  r_x = \frac{n_1\cos\theta_1 - n_2\cos\theta_2}{n_1\cos\theta_1 + n_2\cos\theta_2}, \qquad
+  t_x = 1 + r_x
+\end{equation}
+y偏光に関しては，
+\begin{equation}
+\label{eq:ao:r_p}
+  r_y = \frac{n_2\cos\theta_1 - n_1\cos\theta_2}{n_2\cos\theta_1 + n_1\cos\theta_2}, \qquad
+  t_y = 1 + r_y
+\end{equation}
+であらわされる．ここで，$n_1$，$n_2$はそれぞれ入射媒質と透過媒質の屈折率であり，$\theta_1$，$\theta_2$はそれぞれ入射角と透過角である．
+式\eqref{eq:ao:r_s}を用いて，$n_1 = n + \Delta n$，$n_2 = n$，$\theta_1 = 90^\circ - \theta$とすると，スネルの法則
+$n_1 \sin \theta_1 = n_2 \sin \theta_2$より，$\theta_2$を$\theta_1$の関数として表すことができる．$\Delta n$に関する2次のオーダーを無視すると，
+$\Delta r = - \Delta n / 2n \sin^2 \theta$となり，
+\begin{equation}
+\label{eq:ao:drdn}
+  \frac{dr}{dn} = - \frac{1}{2 n \sin^2 \theta}
+\end{equation}
+が得られる．同様に，式\eqref{eq:ao:r_p}を用いると，
+\begin{equation}
+\label{eq:ao:drdn_p}
+  \frac{dr}{dn} = \frac{-\cos 2\theta}{2 n \sin^2 \theta}
+\end{equation}
+が得られる．ほとんどの音響光学デバイスで$\theta$は小さいため，$\cos 2\theta \approx 1$であり，式\eqref{eq:ao:drdn}と式\eqref{eq:ao:drdn_p}はほぼ同じになる．
+
+式\eqref{eq:ao:drdn}を式\eqref{eq:ao:peakR}に代入し，ブラッグ条件$q = 2k\sin\theta=(4\pi n \sin \theta / \lambda_0)$を用いると，
+\begin{equation}
+\label{eq:ao:peakR_final}
+  R = \frac{\pi^2}{\lambda_0^2}\left(\frac{L}{\sin \theta}\right)^2 \Delta n_0^2
+\end{equation}
+式\eqref{eq:ao:deltan_amp}を用いると，ピーク反射率は
+\begin{equation}
+\label{eq:ao:peakR_Is}
+  R = \frac{\pi^2 M}{2 \lambda_0^2} \left(\frac{L}{\sin \theta}\right)^2 I_s
+\end{equation}
+となり，音響強度$I_s$，物質パラメータ$M$，音波を光が通過するときの，斜め方向の侵入距離$L/\sin \theta$の2乗に比例することがわかる．
+
+$\sin \theta = \lambda / 2 \Lambda$を式\eqref{eq:ao:peakR_Is}に代入すると，
+\begin{equation}
+  2 \pi^2 n^2 \frac{L^2 \Lambda^2}{\lambda_0^4} M I_s,
+\end{equation}
+が得られる．そのため，反射率は$\lambda_0^4$に反比例する(もしくは，$\omega^4$に比例する)．散乱効率が光周波数の4乗に比例する性質は，
+光散乱現象に典型的なものである．
+
+反射率と音響強度の間の比例性は問題を引き起こす．音響強度が大きくなると，$R$は最終的に1を超えることになり，反射強度が入射強度を超えてしまうのだ．．．
+この容認できない結果は，この近似理論の前提条件を違反した結果である．各層からの増分反射は、後続の層から反射する透過波を無くすには小さすぎると想定されていた．
+明らかに，この過程は音波が強力なときは成り立たない．実際には，サチュレーションプロセスが起これば，$R$が1を超えることはない．より正確には，入射光波の減衰を考慮することで，反射率は以下のようにあらわされる．
+\begin{equation}
+  R = \sin^2 \sqrt{R}.
+\end{equation}
+ここで，$R$は近似による表現で，$R_e$は正確な表現である．この関係は，Fig.\ref{ao19_1_4}に示す．最終的に$R \ll 1$のとき，$\sin \sqrt{R} \approx \sqrt{R}$となり，$R_e \approx R$となる．
+
+$M=1.67 \times 10^{-14}　\mathrm{m^2/W}$高密度フリントガラスで作られたブラッグセルを考える．仮に，光波長が$\lambda_0=633~\mathrm{nm}$(He-Neレーザー波長)，音響強度が$I_s=10 \mathrm{W/cm^2}$，光波が音波を通過する距離を$L/\sin\theta=1~\mathrm{mm}$とすると，
+$R=0.0206$，$R_e=0.0205$となる．約$2\%$となる．仮に音波強度が$100~\mathrm{W/cm^2}$になると，$R=0.206$，$R_e=0.192$となり，反射率はおよそ$19\%$まで増加する．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.6\textwidth]{Acousto-opics/ao19_1_4.png}
+  \caption{Dependence of the reflectance of Bragg reflector on the intensity of sound $I_s$. When $I_s$ is small $R_e \approx R$, whici is a linear function of $I_s$.}
+  \label{ao19_1_4}
+\end{figure}
+
+\navytitle{量子的解釈}
+光の量子論によれば，角周波数$\omega$と波数$\mathbf{k}$を持つ光波は，エネルギー$\hbar\omega$，運動量$\hbar\mathbf{k}$を持つ粒子(光子)から成る．
+角周波数$\Omega$，波数ベクトル$\textbf{q}$の音波は，フォトン(音子)と呼ばれる音響粒子としてみなされ，エネルギー$\hbar\Omega$，運動量$\hbar\mathbf{q}$を持つ．
+光と音波の相互作用によって，フォトンとフォノンが結びつき，足しあわされたエネルギーと運動量をもつ新しいフォトンが生まれる．
+周波数$\omega$と波数$\mathbf{k}$を持つ光子は，周波数$\Omega$と波数$\mathbf{q}$を持つフォノンと相互作用して，周波数$\omega \pm \Omega$と波数$\mathbf{k} \pm \mathbf{q}$を持つ新しいフォトンが生まれる(Fig.\ref{ao19_1_6})．
+エネルギーと運動量の保存則より，ドップラーシフトの法則$\omega_r = \omega + \Omega$とブラッグ条件$\mathbf {k_r}=\mathbf{k}+\mathbf{q}$から導かれる$\hbar \omega_r = \hbar \omega + \hbar \Omega$，$\hbar \mathbf{k_r} = \hbar \mathbf{k} + \hbar \mathbf{q}$
+が復元される．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.6\textwidth]{Acousto-opics/ao19_1_6.png}
+  \caption{Bragg diffraction: a photon combines with a phonon to generate a new photon of different frequency and momentum.}
+  \label{ao19_1_t}
+\end{figure}
+
 \section{Acousto-Optic Devices}
-\navytitle{変調器}
+\subsubsection{変調器}
 ブラッグセルにおいて，音波強度が十分に小さい場合，反射光の強度は音波強度に比例する．電気的にコントロールする音響トランスデューサーを使うと反射光の強度は比例的に変化させられる．このデバイスは，
 光波の線形アナログ変調器として使うことができる．
 
@@ -213,7 +525,7 @@ $\Omega \ll \omega$より，反射前後での周波数はほとんど変わら�
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=0.8\textwidth]{ao19_2_1.png}
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_1.png}
   \caption{(a)An acousto-optic modulator. The intensity of the reflected light is proportional to the intensity of sound. (b) An acousto-optic switch}
   \label{ao19_2_1}
 \end{figure}
@@ -231,36 +543,229 @@ $\Omega \ll \omega$より，反射前後での周波数はほとんど変わら�
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=0.8\textwidth]{ao19_2_3.png}
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_3.png}
   \caption{Interaction of an optical plane wave with a modulated (multiple-frequency) acoustic wave. Only the frequency component of sound reflects the light wave. The reflected wave is monochromatic and not modulated.}
   \label{ao19_2_3}
 \end{figure}
 
-帯域幅$B$の変調を達成するためには，帯域$f_\mathrm{0} \pm B$内のすべての音響周波数成分が入射光波と相互作用する必要がある．そのため，より許容できる状況が必要である．仮に，入射光波が幅$D$のビームで，角度分散が$\delta \theta = \lambda / D$
-であるとする．そして，変調音波が平面波と仮定する．すると，音の各周波数成分は、適合するブラッグ角を持つ光学的平面波と相互作用する (Fig.\ref{ao19_2_4})。周波数帯域$f_\mathrm{0} \pm B$は光波ビームの角度分散
+帯域幅 $B$ の変調を実現するためには，帯域 $f_0 \pm B$ 内に含まれるすべての音響周波数成分が入射光と相互作用する必要がある。そのためには，厳密なブラッグ条件が緩和された状況を考える必要がある。
+
+ここでは，入射光波が幅 $D$ の有限なビームであり，回折により角度分散
+\begin{equation}
+\label{eq:ao:delta_theta}
+\delta\theta = \frac{\lambda}{D}
+\end{equation}
+を持つと仮定する。一方，変調された音波は平面波とする。このとき，音波の各周波数成分は，それぞれに対応するブラッグ角をもつ光の角度成分と相互作用する（Fig.~\ref{ao19_2_4}）。
+
+周波数帯域 $f_0 \pm B$ は，光ビームの角度分散
 \begin{equation}
 \label{eq:ao:bandwidth}
-  \delta \theta = \frac{(2 \pi / v_\mathrm{s})B}{2 \pi / \lambda} = \frac{\lambda B}{v_\mathrm{s}}  
+  \delta \theta = \frac{(2 \pi / v_\mathrm{s}) B}{2 \pi / \lambda}
+  = \frac{\lambda B}{v_\mathrm{s}}
 \end{equation}
-に相当する．そのため，変調器の帯域は
+に対応する。したがって，光ビームが許容できる角度分散によって，変調器の帯域幅は
 \begin{equation}
 \label{eq:ao:mod_bandwidth}
-  B = \frac{v_\mathrm{s}}{\lambda} \delta \theta = \frac{v_\mathrm{s}}{\lambda} \frac{\lambda}{D} = \frac{v_\mathrm{s}}{D} 
+  B = \frac{v_\mathrm{s}}{\lambda} \delta \theta
+    = \frac{v_\mathrm{s}}{\lambda} \frac{\lambda}{D}
+    = \frac{v_\mathrm{s}}{D}
 \end{equation}
+と定まる。
 
+さらに，
 \begin{equation}
 \label{eq:ao:mod_bandwidth_final}
-  B = \frac{1}{\mathbf{T}}, \quad \mathbf{T} = \frac{D}{v_\mathrm{s}}
+  B = \frac{1}{T}, \qquad
+  T = \frac{D}{v_\mathrm{s}}
 \end{equation}
-である．ここで，$\mathbf{T}$は音波がビーム幅$D$を通過するのに要する時間である．光と音の相互作用領域内の全点において音波の振幅を変えるには時間Tを要し、変調の最大周波数は1/T Hzとなるため，これは予想通りの結果である．
-変調器の帯域幅を増加させたい場合は，光波ビームを小さな領域にフォーカスさせる必要がある．
+と表すことができる。ここで $T$ は，音波が光ビーム幅 $D$ を通過するのに要する時間である。光と音の相互作用領域全体にわたって音波振幅を変化させるには時間 $T$ を要するため，変調の最大周波数は $1/T$ となる。これは直感的にも妥当な結果である。
+したがって，変調器の帯域幅を増加させるためには，光波ビームをより小さな領域にフォーカスさせる必要がある。
+
+包絡線による変調帯域は音波と作用するビーム幅$D$に依存し，周波数選択性に関しては，ブラッグセルの長さ $L$ にも依存する。長いブラッグセルは鋭い周波数選択性をもたらし，変調帯域を狭くする。
+同調周波数に関しては，トランスデューサの周波数応答が最も支配的である．
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=0.8\textwidth]{ao19_2_4.png}
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_4.png}
   \caption{Interaction of an optical beam of angular divergence $\delta\theta$ with an acoustic plane wave of frequency in the band $f_0 \pm B$. There are many parallel $q$ vectors of different lengths each matching a direction of textwidth
   incident light.}
   \label{ao19_2_4}
+\end{figure}
+
+\subsubsection{スキャナー}
+音響光学セルは光波のスキャナーとして使うこともできる．これは，偏向角$2θ$と音波の周波数$f$の線形な関係に由来する．
+\begin{equation}
+  2θ = \frac{2πf}{v_s}
+\end{equation}
+ここで，$\theta$は十分小さく，$\sin \theta \approx \theta$と近似している.よって，音波の周波数$f$を変えることで，偏向角は2$\theta$が変化する．
+
+難しいのは，$\theta$は入射と反射の間の角の両方を表現することである．つまり，反射角を変化させるためには，入射角と音波の周波数を同時に変化させる必要がある．
+これは，音波の傾きを伴う．Fig.\ref{ao19_2_5}にこの原理を示す．音波の周波数を変えるためには，周波数変調器が必要となる．
+音波ビームを傾けるためには，音響トランスデューサフェーズドアレイのような洗練されたシステムが必要である．そして，傾き角はFMドライバーと同期させる必要がある．
+
+音波のチルトの要件は，すべてのスキャン方向以上の角分散をもつ音波を使えば軽減される．音波の周波数を変えるとブラッグ角は変化し，向かってくる光波は適合した方向の音響平面波だけを選択する．
+しかし，このシステムの効率はもちろん低くなる．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_5.png}
+  \caption{Scanning by changing the sound frequency and direction. The sound wave is tilted by use of an array of transducers driven by signals differing by a phase $\phi$.}
+  \label{ao19_2_5}
+\end{figure}
+
+\navytitle{スキャン角}
+音波の周波数が$f$の時，入射光波は音波と角度$\theta=(\lambda / 2 v_s) f$で相互作用し，Fig.\ref{ao19_2_6}のように$2\theta$の偏向角を持つ．音波の周波数を$f_0$から$f_0+B$に変化させると，偏向角$2 \theta$は
+スキャン角
+\begin{equation}
+  \Delta \theta = \frac{\lambda}{v_s}B
+\end{equation}
+でスウィープされる．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_6.png}
+  \caption{Scanning an optical wave by varying the frequency of a sound beam of angular divergence $\delta\theta_s$ over the frequency range $f_0 \leq f \leq f_0 + B$.}
+  \label{ao19_2_6}
+\end{figure}
+
+\navytitle{分解できるスポット数}
+光波が角度幅$\delta \theta = \lambda / D$をもち，$\delta \theta \ll \delta \theta_s$であるとき，偏向角も同じく$\delta \theta$の幅をもつ．
+スキャナーの分解できるスポットの数(スキャン範囲内での重ならない角度幅の数)は，
+\begin{equation}
+  N = \frac{\Delta \theta}{\delta \theta} = \frac{\lambda / v_s}{\lambda / D} = \frac{D}{v_s}B
+\end{equation}
+\begin{equation}
+  N = \mathbf{T}B
+\end{equation}
+であり，$B$は音波を生成するために使うFM変調器の帯域幅である．そして，$T=D/v_s$は光波を通過する音波の遷移時間である(Fig.\ref{ao19_2_7})．
+
+よって，分解できるスポット数は時間-帯域幅積に等しい．この数は，デバイスの自由度を示し，スキャナーの許容角の重要な指標となる．
+$N$を増やす場合には，長い遷移時間$\mathbf{T}$が必要になる．これは，変調帯域$B=1/\mathbf{T}$が小さな$\mathbf{T}$を選ぶことで大きくなるAOMの要件とは逆になる．
+音速が遅い材料ほど，同じ周波数掃引幅で走査角は大きくなり，同じ分解点数を得るのに必要なビーム幅は小さくなる．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_7.png}
+  \caption{Resolvable spots of an acousto-optic scanner.}
+  \label{ao19_2_7}
+\end{figure}
+
+\navytitle{分光器としての音響光学スキャナ}
+偏向角と音波の間の比例性は，音響分光器として使える．異なる周波数のスペクトルを含む音波は，光をさまざまな方向に分散させる．
+特定の方向における偏向光の強度は，対応する周波数における音波成分のパワーに比例する(Fig.\ref{ao19_2_8})．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_8.png}
+  \caption{Each frequency component of the sound wave deflects light in a different direction. The acousto-optic cell serves as an acoutic spectrum analyzer.}
+  \label{ao19_2_8}
+\end{figure}
+
+\subsubsection{空間スウィッチ}
+音響光学セルは，1つ以上の光ビームが運ぶ情報を1つ以上の選択された方向へルーティング空間スウィッチとして使用できる．いくつかの
+相互接続方式が可能である．
+
+音響光学セルでは，入射する光ビームがFig.\ref{ao19_2_9}に示すように，音響波の周波数がN個の可能な値()$f_1，f_2，...，f_n$)のいずれかである場合に，対応するN個の方向
+($\theta_1，\theta_2，...，\theta_n$)のいずれかに偏向される．この装置は一つのビームをN方向のいずれかに導く．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_9.png}
+  \caption{Routing an optical beam to one of N directions. By applying an acoustic wave of frequency $f_3$, for example, the optical beam is deflected by an angle $\theta_3$ and routed to point 3.}
+  \label{ao19_2_9}
+\end{figure}
+
+$f_1$，$f_2$の2つの周波数で構成される音波を用いれば，Fig.\ref{ao19_2_10}に示すように，光ビームを同時に複数の方向にルーティングできる．
+つまり，M個の周波数の音波を用いれば，M個の光ビームを同時にM個の方向にルーティングできる．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_10.png}
+  \caption{Routing a light beam simultaneously to a number of directions}
+  \label{ao19_2_10}
+\end{figure}
+
+音響光学セルの長さを2つに分割することを考える．ある時間では，一つのセグメントで音響周波数$f_1$の音波，もう一つのセグメントでは，$f_2$の音波が流れる．これは、周波数変調された電気信号を2つのパルスとして生成することで実現できる。
+周波数$f_1$のパルスに続いて周波数$f_2$のパルスが発生し，それぞれは$\mathbf{T/2}$だけ続く．ここで，$\mathbf{T}/2=W/v_s$は音波がセル長さ$W$を通過する遷移時間である．音波の先頭がセルの最後に到達すると，セルの上部のビームは$f_1$に対応する$\theta_1$，
+下部のビームは$f_2$に対応する$\theta_2$の方向へ偏向させて，二つの入射光を処理する．これはビームのそれぞれを考えられる多方向に接続するためのスウィッチである．各セグメントで複数の周波ス成分を配置することで，2つのビームそれぞれが，同時に複数の方向へルーティングされる．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_11.png}
+  \caption{Routing each of two light beams to a set of specified directions. The acoustic wave is generated by a frequency-shift keyed electric signal.}
+  \label{ao19_2_11}
+\end{figure}
+
+同じ周波数$f$で異なる振幅を持つ調和音波でセルをN個に分けるとする．この結果，N本の入力ビーム強度を変調する空間光変調器となる(Fig.\ref{ao19_2_12})．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_12.png}
+  \caption{The spatial light modulator modulates N optical beams. The acoustic wave is drive by an amplitude-modulated electric signal.}
+  \label{ao19_2_12}
+\end{figure}
+
+最も一般的な相互接続アーキテクチャは，セルがL個のセグメントにわけられ，各セグメントがM個の周波数をもつ音波を伝送するものである．
+このデバイスはランダムアクセススイッチとして機能し，L個の入力ビームが同時にM方向へとルーティングされる(Fig.\ref{ao19_2_13})．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_13.png}
+  \caption{An arbitrary interconnection switch routes each of L incoming light beams for the random access of M points.}
+  \label{ao19_2_13}
+\end{figure}
+
+\navytitle{相互接続容量}
+音響光学デバイスで構築される相互接続の数には上限がある．仮に，音響光学セルが$L$個の入射光のビームのルーティングに使われ，最大$M$方向に同時にルーティングされるとする．
+この積$ML$は時間-帯域積$N=TB$を超えることはできない．
+\begin{equation}
+\label{eq:ml_limit}
+ML \leq N
+\end{equation}
+この相互接続の上限境界は，デバイスの相互接続容量と呼ばれる．
+
+$L$個のセグメントを持つ音響光学セルはそれぞれ持続時間$\mathbf{T/L}$のL個のセグメントで構成される音波を使う．$M$個の独立な点に対応するセグメントを設けるには，音波は一つのセグメントあたり$M$個の独立した周波数成分を運ぶ必要がある．
+信号の持続時間$\mathbf{T}/L$に対して，固有の周波数不確かさ$L/\mathbf{T}$が生じる．そのため，$M$個の周波数成分は少なくともその周波数不確かさ分で分離されなければならない．
+利用可能な帯域幅$B$内に$M$個の成分を配置するためには，$M(L/\mathbf{T}) \leq B$が成立する必要があり，ここから$ML \leq \mathbf{T}B$が導かれ，したがって式\eqref{eq:ml_limit}が成り立つ．
+
+例えば単一の光ビーム（$L=1$）は$N=TB$点のいずれにも接続可能であるが，2本のビームはそれぞれ最大で$N/2$点に接続可能であり，以下同様である．
+これは，利用可能な時間-帯域積$N=TB$を，それぞれ$M$個の独立した周波数を含む$L$個の時間区間に分割する問題である．可能な組み合わせの例をFig.\ref{ao19_2_14}に示す．
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_14.png}
+  \caption{Several example of dividing the time-bandwidth region $\mathbf{T}B$ in the time-frequency diagram into $N = \mathbf{T}B$ subdivisions. (a) A scanner: a single time segment
+  containing $N$ frequency segments, (b) A spatial light modulator: $N$ time segments each containing one frequency component. (c) An interconnection switch: $L$ time segments each containing $M=N/L$ frequency
+  segments.}
+  \label{ao19_2_14}
+\end{figure}
+
+\subsubsection{フィルター，周波数シフター，アイソレーター}
+音響光学セルはフィルター，周波数シフター，光学アイソレーターなどの多くのアプリケーションで有用である．
+
+\navytitle{可変音響光学フィルター}
+ブラッグ条件$\sin \theta = \lambda / 2\Lambda$は，角度$\theta$，音波長$\Lambda$，光波長$\lambda$を関連付ける．仮に$\theta$と$\Lambda$がわかっていれば，反射は光波の単一波長
+$\lambda = 2 \Lambda \sin \theta$のみで生じる．この波長選択特性は，広帯域の波長スペクトルをもつ光波のフィルタとして使うことができ，角度$\theta$と音波の周波数$f$を変えることで，フィルターの中心波長を変更することができる．
+
+\navytitle{周波数シフター}
+周波数シフターはさまざまな場面で有用で，光ヘテロダイン，光FM変調器，レーザードップラー速度計などを含むフォトニクスにおいてさまざまな応用がある．ブラッグ反射光は音波によって周波数シフトするため，
+音響光学セルは可変周波数シフターとして機能する．ヘテロダイン光受信機では，受信した振幅・位相変調光は異なる周波数を持つ局所発振器として動く局所光源からのコヒーレントな光波と混合する．
+この2つの光波がビートを生じ，検出される信号は両者の周波数差で変調される．検出信号から受信信号の振幅と位相の情報が得られる．音響光学素子は光波に対し，ヘテロダインに必要な周波数シフトを与える．
+
+\navytitle{光学アイソレーター}
+光学アイソレータは反射光が元の光源へ逆戻りすることを防ぐためによく用いられる一方項の光バルブである．このアイソレータは，反射光がレーザープロセスと相互作用して
+有害な影響(ノイズ)を生じさせる可能性があるため，半導体レーザーと組み合わせて使用されることがある(レーザーでは，共振器で光が往復して発振するが，外部から戻ってきた反射光は
+レーザー共振器に余計なフィードバックを与え，発振条件が乱れる．半導体レーザーは共振器長が短く，キャリアが電気的にすぐ動き，利得と屈折率が強く連動し，緩和振動も絡んで不安定化しやすい．
+結果として，小さい戻り光でももんだいになりやすい)．そして，音響光学セルはアイソレーターとして機能する．仮に，周波数アップシフトブラッグ回折光の一部がミラーによって反射し，パスを逆に戻り，
+セルに入るとする(Fig.\ref{ao19_2_15})．光波は第二回のブラッグ回折を受け，それに伴い第二の周波数上昇が生じる．戻り光は音波の2倍の周波数分の変調を受けているため，フィルターを設置してこれを
+防ぐことができる．フィルターがない場合だとしても，レーザープロセスは周波数シフトされた光に対して感度が低い．
+
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{Acousto-opics/ao19_2_15.png}
+  \caption{An acousto-optic isolator.}
+  \label{ao19_2_15}
 \end{figure}
 
 \end{document}
