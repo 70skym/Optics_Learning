@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2026.1.28)  4 FEB 2026 12:27
+This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2026.1.28)  13 FEB 2026 11:50
  restricted system commands enabled.
 **c:/Users/Owner/Documents/work/Optics/Optics
 (c:/Users/Owner/Documents/work/Optics/Optics.tex
@@ -698,184 +698,190 @@ Package luatex.def Info: Diffraction-optics/df4.png  used on input line 232.
 
 
 [6<./Diffraction-optics/df4.png>]
-<Acousto-opics/ao19_0_3.png, id=43, 448.95pt x 404.055pt>
-File: Acousto-opics/ao19_0_3.png Graphic file (type png)
-<use Acousto-opics/ao19_0_3.png>
-Package luatex.def Info: Acousto-opics/ao19_0_3.png  used on input line 289.
-(luatex.def)             Requested size: 307.2929pt x 276.56638pt.
+<Diffraction-optics/df5.png, id=43, 581.664pt x 375.585pt>
+File: Diffraction-optics/df5.png Graphic file (type png)
+<use Diffraction-optics/df5.png>
+Package luatex.def Info: Diffraction-optics/df5.png  used on input line 291.
+(luatex.def)             Requested size: 307.2929pt x 198.42296pt.
 
 
 [7]
-<Acousto-opics/ao19_1_1.png, id=47, 692.697pt x 336.165pt>
+
+[8<./Diffraction-optics/df5.png>]
+<Acousto-opics/ao19_0_3.png, id=53, 448.95pt x 404.055pt>
+File: Acousto-opics/ao19_0_3.png Graphic file (type png)
+<use Acousto-opics/ao19_0_3.png>
+Package luatex.def Info: Acousto-opics/ao19_0_3.png  used on input line 356.
+(luatex.def)             Requested size: 307.2929pt x 276.56638pt.
+
+
+[9<./Acousto-opics/ao19_0_3.png>]
+<Acousto-opics/ao19_1_1.png, id=58, 692.697pt x 336.165pt>
 File: Acousto-opics/ao19_1_1.png Graphic file (type png)
 <use Acousto-opics/ao19_1_1.png>
-Package luatex.def Info: Acousto-opics/ao19_1_1.png  used on input line 341.
+Package luatex.def Info: Acousto-opics/ao19_1_1.png  used on input line 408.
 (luatex.def)             Requested size: 409.72125pt x 198.8383pt.
 
 
-[8<./Acousto-opics/ao19_0_3.png>]
-
-[9<./Acousto-opics/ao19_1_1.png>]
-<Acousto-opics/ao19_1_2.png, id=58, 815.994pt x 403.836pt>
-File: Acousto-opics/ao19_1_2.png Graphic file (type png)
-<use Acousto-opics/ao19_1_2.png>
-Package luatex.def Info: Acousto-opics/ao19_1_2.png  used on input line 408.
-(luatex.def)             Requested size: 409.72125pt x 202.77402pt.
-LaTeX Font Info:    Font shape `JY3/mc/m/n' will be
-(Font)              scaled to size 5.54828pt on input line 409.
-LaTeX Font Info:    Font shape `JY3/mc/m/n' will be
-(Font)              scaled to size 4.62357pt on input line 409.
-LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
-(Font)              scaled to size 8.32242pt on input line 409.
-LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
-(Font)              scaled to size 5.54828pt on input line 409.
-LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
-(Font)              scaled to size 4.62357pt on input line 409.
-(load cache: extra_lmroman6-regular.luc)
-LaTeX Font Info:    Font shape `JT3/mc/m/n' will be
-(Font)              scaled to size 5.54828pt on input line 409.
-(load cache: extra_lmroman5-regular.luc)
-LaTeX Font Info:    Font shape `JT3/mc/m/n' will be
-(Font)              scaled to size 4.62357pt on input line 409.
-
-
-[10<./Acousto-opics/ao19_1_2.png>]
+[10<./Acousto-opics/ao19_1_1.png>]
 
 [11]
+<Acousto-opics/ao19_1_2.png, id=67, 815.994pt x 403.836pt>
+File: Acousto-opics/ao19_1_2.png Graphic file (type png)
+<use Acousto-opics/ao19_1_2.png>
+Package luatex.def Info: Acousto-opics/ao19_1_2.png  used on input line 475.
+(luatex.def)             Requested size: 409.72125pt x 202.77402pt.
+LaTeX Font Info:    Font shape `JY3/mc/m/n' will be
+(Font)              scaled to size 5.54828pt on input line 476.
+LaTeX Font Info:    Font shape `JY3/mc/m/n' will be
+(Font)              scaled to size 4.62357pt on input line 476.
+LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
+(Font)              scaled to size 8.32242pt on input line 476.
+LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
+(Font)              scaled to size 5.54828pt on input line 476.
+LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
+(Font)              scaled to size 4.62357pt on input line 476.
+(load cache: extra_lmroman6-regular.luc)
+LaTeX Font Info:    Font shape `JT3/mc/m/n' will be
+(Font)              scaled to size 5.54828pt on input line 476.
+(load cache: extra_lmroman5-regular.luc)
+LaTeX Font Info:    Font shape `JT3/mc/m/n' will be
+(Font)              scaled to size 4.62357pt on input line 476.
 
-[12]
-<Acousto-opics/ao19_1_4.png, id=76, 569.181pt x 428.364pt>
+
+[12<./Acousto-opics/ao19_1_2.png>]
+
+[13]
+<Acousto-opics/ao19_1_4.png, id=81, 569.181pt x 428.364pt>
 File: Acousto-opics/ao19_1_4.png Graphic file (type png)
 <use Acousto-opics/ao19_1_4.png>
-Package luatex.def Info: Acousto-opics/ao19_1_4.png  used on input line 498.
+Package luatex.def Info: Acousto-opics/ao19_1_4.png  used on input line 565.
 (luatex.def)             Requested size: 307.2929pt x 231.2739pt.
 LaTeX Font Info:    Font shape `JT3/mc/b/n' in size <14.4> not available
-(Font)              Font shape `JT3/gt/m/n' tried instead on input line 505.
+(Font)              Font shape `JT3/gt/m/n' tried instead on input line 572.
 LaTeX Font Info:    Font shape `JT3/gt/m/n' will be
-(Font)              scaled to size 13.31586pt on input line 505.
+(Font)              scaled to size 13.31586pt on input line 572.
 LaTeX Font Info:    Font shape `JY3/mc/b/n' in size <14.4> not available
-(Font)              Font shape `JY3/gt/m/n' tried instead on input line 505.
+(Font)              Font shape `JY3/gt/m/n' tried instead on input line 572.
 LaTeX Font Info:    Font shape `JY3/gt/m/n' will be
-(Font)              scaled to size 13.31586pt on input line 505.
+(Font)              scaled to size 13.31586pt on input line 572.
 (load cache: extra_lmroman10-bold.luc)(load cache: extra_lmroman7-regular.luc)
 LaTeX Font Info:    Font shape `JT3/mc/m/n' will be
-(Font)              scaled to size 6.47299pt on input line 505.
+(Font)              scaled to size 6.47299pt on input line 572.
 (load cache: extra_lmroman7-bold.luc)
 
-LaTeX Warning: Reference `ao19_1_6' on page 13 undefined on input line 507.
+LaTeX Warning: Reference `ao19_1_6' on page 14 undefined on input line 574.
 
-<Acousto-opics/ao19_1_6.png, id=77, 550.347pt x 428.364pt>
+<Acousto-opics/ao19_1_6.png, id=82, 550.347pt x 428.364pt>
 File: Acousto-opics/ao19_1_6.png Graphic file (type png)
 <use Acousto-opics/ao19_1_6.png>
-Package luatex.def Info: Acousto-opics/ao19_1_6.png  used on input line 513.
+Package luatex.def Info: Acousto-opics/ao19_1_6.png  used on input line 580.
 (luatex.def)             Requested size: 307.2929pt x 239.18282pt.
 
 
-[13<./Acousto-opics/ao19_1_4.png>]
-<Acousto-opics/ao19_2_1.png, id=85, 887.169pt x 400.113pt>
+[14]
+
+[15<./Acousto-opics/ao19_1_4.png><./Acousto-opics/ao19_1_6.png>]
+<Acousto-opics/ao19_2_1.png, id=94, 887.169pt x 400.113pt>
 File: Acousto-opics/ao19_2_1.png Graphic file (type png)
 <use Acousto-opics/ao19_2_1.png>
-Package luatex.def Info: Acousto-opics/ao19_2_1.png  used on input line 528.
+Package luatex.def Info: Acousto-opics/ao19_2_1.png  used on input line 595.
 (luatex.def)             Requested size: 409.72125pt x 184.78073pt.
-
-
-[14<./Acousto-opics/ao19_1_6.png><./Acousto-opics/ao19_2_1.png>]
-<Acousto-opics/ao19_2_3.png, id=91, 625.683pt x 343.392pt>
+<Acousto-opics/ao19_2_3.png, id=95, 625.683pt x 343.392pt>
 File: Acousto-opics/ao19_2_3.png Graphic file (type png)
 <use Acousto-opics/ao19_2_3.png>
-Package luatex.def Info: Acousto-opics/ao19_2_3.png  used on input line 546.
+Package luatex.def Info: Acousto-opics/ao19_2_3.png  used on input line 613.
 (luatex.def)             Requested size: 409.72125pt x 224.87361pt.
 
 
-[15<./Acousto-opics/ao19_2_3.png>]
-<Acousto-opics/ao19_2_4.png, id=96, 926.37pt x 400.113pt>
+[16<./Acousto-opics/ao19_2_1.png>]
+
+[17<./Acousto-opics/ao19_2_3.png>]
+<Acousto-opics/ao19_2_4.png, id=104, 926.37pt x 400.113pt>
 File: Acousto-opics/ao19_2_4.png Graphic file (type png)
 <use Acousto-opics/ao19_2_4.png>
-Package luatex.def Info: Acousto-opics/ao19_2_4.png  used on input line 589.
+Package luatex.def Info: Acousto-opics/ao19_2_4.png  used on input line 656.
 (luatex.def)             Requested size: 409.72125pt x 176.96605pt.
-
-
-[16<./Acousto-opics/ao19_2_4.png>]
-<Acousto-opics/ao19_2_5.png, id=102, 679.776pt x 446.541pt>
+<Acousto-opics/ao19_2_5.png, id=105, 679.776pt x 446.541pt>
 File: Acousto-opics/ao19_2_5.png Graphic file (type png)
 <use Acousto-opics/ao19_2_5.png>
-Package luatex.def Info: Acousto-opics/ao19_2_5.png  used on input line 611.
+Package luatex.def Info: Acousto-opics/ao19_2_5.png  used on input line 678.
 (luatex.def)             Requested size: 409.72125pt x 269.15312pt.
 
 
-[17<./Acousto-opics/ao19_2_5.png>]
-<Acousto-opics/ao19_2_6.png, id=107, 761.682pt x 446.541pt>
+[18<./Acousto-opics/ao19_2_4.png>]
+<Acousto-opics/ao19_2_6.png, id=111, 761.682pt x 446.541pt>
 File: Acousto-opics/ao19_2_6.png Graphic file (type png)
 <use Acousto-opics/ao19_2_6.png>
-Package luatex.def Info: Acousto-opics/ao19_2_6.png  used on input line 626.
+Package luatex.def Info: Acousto-opics/ao19_2_6.png  used on input line 693.
 (luatex.def)             Requested size: 409.72125pt x 240.2087pt.
-<Acousto-opics/ao19_2_7.png, id=108, 685.032pt x 423.108pt>
+
+
+[19<./Acousto-opics/ao19_2_5.png><./Acousto-opics/ao19_2_6.png>]
+<Acousto-opics/ao19_2_7.png, id=117, 685.032pt x 423.108pt>
 File: Acousto-opics/ao19_2_7.png Graphic file (type png)
 <use Acousto-opics/ao19_2_7.png>
-Package luatex.def Info: Acousto-opics/ao19_2_7.png  used on input line 648.
+Package luatex.def Info: Acousto-opics/ao19_2_7.png  used on input line 715.
 (luatex.def)             Requested size: 409.72125pt x 253.07265pt.
-<Acousto-opics/ao19_2_8.png, id=109, 505.671pt x 435.372pt>
+<Acousto-opics/ao19_2_8.png, id=118, 505.671pt x 435.372pt>
 File: Acousto-opics/ao19_2_8.png Graphic file (type png)
 <use Acousto-opics/ao19_2_8.png>
-Package luatex.def Info: Acousto-opics/ao19_2_8.png  used on input line 659.
+Package luatex.def Info: Acousto-opics/ao19_2_8.png  used on input line 726.
 (luatex.def)             Requested size: 409.72125pt x 352.76895pt.
 
 
-[18<./Acousto-opics/ao19_2_6.png>]
-<Acousto-opics/ao19_2_9.png, id=114, 854.538pt x 435.372pt>
+[20<./Acousto-opics/ao19_2_7.png>]
+<Acousto-opics/ao19_2_9.png, id=123, 854.538pt x 435.372pt>
 File: Acousto-opics/ao19_2_9.png Graphic file (type png)
 <use Acousto-opics/ao19_2_9.png>
-Package luatex.def Info: Acousto-opics/ao19_2_9.png  used on input line 673.
+Package luatex.def Info: Acousto-opics/ao19_2_9.png  used on input line 740.
 (luatex.def)             Requested size: 409.72125pt x 208.74367pt.
-<Acousto-opics/ao19_2_10.png, id=115, 850.596pt x 435.153pt>
+<Acousto-opics/ao19_2_10.png, id=124, 850.596pt x 435.153pt>
 File: Acousto-opics/ao19_2_10.png Graphic file (type png)
 <use Acousto-opics/ao19_2_10.png>
-Package luatex.def Info: Acousto-opics/ao19_2_10.png  used on input line 683.
+Package luatex.def Info: Acousto-opics/ao19_2_10.png  used on input line 750.
 (luatex.def)             Requested size: 409.72125pt x 209.60146pt.
 
 
-[19<./Acousto-opics/ao19_2_7.png>]
-
-[20<./Acousto-opics/ao19_2_8.png><./Acousto-opics/ao19_2_9.png>]
-<Acousto-opics/ao19_2_11.png, id=125, 662.256pt x 472.383pt>
+[21<./Acousto-opics/ao19_2_8.png>]
+<Acousto-opics/ao19_2_11.png, id=130, 662.256pt x 472.383pt>
 File: Acousto-opics/ao19_2_11.png Graphic file (type png)
 <use Acousto-opics/ao19_2_11.png>
-Package luatex.def Info: Acousto-opics/ao19_2_11.png  used on input line 694.
+Package luatex.def Info: Acousto-opics/ao19_2_11.png  used on input line 761.
 (luatex.def)             Requested size: 409.72125pt x 292.24733pt.
-<Acousto-opics/ao19_2_12.png, id=126, 547.5pt x 460.557pt>
+<Acousto-opics/ao19_2_12.png, id=131, 547.5pt x 460.557pt>
 File: Acousto-opics/ao19_2_12.png Graphic file (type png)
 <use Acousto-opics/ao19_2_12.png>
-Package luatex.def Info: Acousto-opics/ao19_2_12.png  used on input line 703.
+Package luatex.def Info: Acousto-opics/ao19_2_12.png  used on input line 770.
 (luatex.def)             Requested size: 409.72125pt x 344.67198pt.
-
-
-[21<./Acousto-opics/ao19_2_10.png><./Acousto-opics/ao19_2_11.png>]
-<Acousto-opics/ao19_2_13.png, id=133, 869.211pt x 498.225pt>
+<Acousto-opics/ao19_2_13.png, id=132, 869.211pt x 498.225pt>
 File: Acousto-opics/ao19_2_13.png Graphic file (type png)
 <use Acousto-opics/ao19_2_13.png>
-Package luatex.def Info: Acousto-opics/ao19_2_13.png  used on input line 713.
+Package luatex.def Info: Acousto-opics/ao19_2_13.png  used on input line 780.
 (luatex.def)             Requested size: 409.72125pt x 234.84999pt.
 
 
-[22<./Acousto-opics/ao19_2_12.png>]
-<Acousto-opics/ao19_2_14.png, id=138, 886.731pt x 351.714pt>
+[22<./Acousto-opics/ao19_2_9.png><./Acousto-opics/ao19_2_10.png>]
+
+[23<./Acousto-opics/ao19_2_11.png><./Acousto-opics/ao19_2_12.png>]
+<Acousto-opics/ao19_2_14.png, id=143, 886.731pt x 351.714pt>
 File: Acousto-opics/ao19_2_14.png Graphic file (type png)
 <use Acousto-opics/ao19_2_14.png>
-Package luatex.def Info: Acousto-opics/ao19_2_14.png  used on input line 736.
+Package luatex.def Info: Acousto-opics/ao19_2_14.png  used on input line 803.
 (luatex.def)             Requested size: 409.72125pt x 162.50954pt.
 
 
-[23<./Acousto-opics/ao19_2_13.png><./Acousto-opics/ao19_2_14.png>]
-<Acousto-opics/ao19_2_15.png, id=144, 671.454pt x 438.219pt>
+[24<./Acousto-opics/ao19_2_13.png>]
+
+[25<./Acousto-opics/ao19_2_14.png>]
+<Acousto-opics/ao19_2_15.png, id=152, 671.454pt x 438.219pt>
 File: Acousto-opics/ao19_2_15.png Graphic file (type png)
 <use Acousto-opics/ao19_2_15.png>
-Package luatex.def Info: Acousto-opics/ao19_2_15.png  used on input line 766.
+Package luatex.def Info: Acousto-opics/ao19_2_15.png  used on input line 833.
 (luatex.def)             Requested size: 409.72125pt x 267.40681pt.
 
 
-[24]
-
-[25<./Acousto-opics/ao19_2_15.png>] (./Optics.aux)
+[26<./Acousto-opics/ao19_2_15.png>] (./Optics.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -887,19 +893,19 @@ LaTeX Warning: There were undefined references.
 )
 
 Here is how much of LuaTeX's memory you used:
- 9649 strings out of 475506
- 156566,662416 words of node,token memory allocated
- 3820 words of node memory still in use:
-   10 hlist, 2 vlist, 5 rule, 2 glue, 4 kern, 1 glyph, 1466 attribute, 57 glue_spec, 144 attribute_list, 1 write, 13 user_defined nodes
-   avail lists: 1:39,2:36864,3:269,4:144,5:295,6:32,7:3991,8:84,9:1874,10:38,11:98
- 32411 multiletter control sequences out of 65536+600000
+ 9670 strings out of 475506
+ 156557,662416 words of node,token memory allocated
+ 4204 words of node memory still in use:
+   10 hlist, 2 vlist, 5 rule, 2 glue, 4 kern, 1 glyph, 1642 attribute, 57 glue_spec, 160 attribute_list, 1 write, 13 user_defined nodes
+   avail lists: 1:41,2:44598,3:324,4:144,5:298,6:28,7:4811,8:85,9:1941,10:38,11:88
+ 32429 multiletter control sequences out of 65536+600000
  84 fonts using 61656719 bytes
  125i,6n,128p,1947b,550s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman6-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman10-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman9-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman12-regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/haranoaji/HaranoAjiMincho-Regular.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/haranoaji/HaranoAjiGothic-Medium.otf><c:/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman12-bold.otf><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx6.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on Optics.pdf (25 pages, 3263038 bytes).
+Output written on Optics.pdf (26 pages, 3392581 bytes).
 
-PDF statistics: 255 PDF objects out of 1000 (max. 8388607)
- 140 compressed objects within 2 object streams
+PDF statistics: 260 PDF objects out of 1000 (max. 8388607)
+ 142 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 

@@ -236,6 +236,7 @@ $e^{ik\rho}\to1$，$ik\rho\to0$，$U(\mathbf r')\to U(P)$ が成り立つ。
 
 積分面は開口によって境界付けられた球面キャップとして取られる．$r'$が定数のとき$\cos({\mathbf{n}, \mathbf{r'}})$は定数となり，$\cos(\mathbf{n, r'})=-1$とする場合，フレネル-キルヒホッフの積分定理は
 \begin{equation}
+  \label{eq:fresnel_kirchhoff1}
   U(P) = - \frac{ik}{4\pi} \iint \frac{U_s e^{i(kr-\omega t)}}{r} [\cos(\mathbf{n, r})+1] dS
 \end{equation}
 となる．ここで，
@@ -251,11 +252,77 @@ $e^{ik\rho}\to1$，$ik\rho\to0$，$U(\mathbf r')\to U(P)$ が成り立つ。
 議論のケースでは，$\cos(\mathbf{n}, \mathbf{r'}) = -1$であるため，傾斜係数は$\cos (\mathbf{n}, \mathbf{r}) + 1$となる．$\cos(\mathbf{n}, \mathbf{r})=1$をとる進行方向では，傾斜係数は2となり最大値となる．
 
 \begin{equation}
+  \label{eq:fresnel_kirchhoff2}
   U(P) = \iint \frac{U_s}{i\lambda r}e^{i(kr-\omega t)} dS
 \end{equation}
   一方で，$\cos(\mathbf{n}, \mathbf{r})=-1$をとる方向では，傾斜係数は0となり，第二波が打ち消し合う．これが，なぜ元の波面から後ろ向きの波面が生まれないかの説明になる．ホイヘンスの原理では，傾斜係数を含まず，
 後退波を考慮していなかったが，フレネル-キルヒホッフの積分定理は，この傾斜係数を含むことで，後退波を打ち消すことを示している．係数$-i$の存在が第一波に対する90度位相シフトした回折波を意味し，この要素もホイヘンスの原理
 には含まれていなかった．
+
+\subsection{フレネル回折とフラウンホーファー回折}
+回折の問題は，点光源の位置$\mathrm{P_0}$，スクリーンの形状とその上で定義される等価複素振幅フィルター$g$を与えて，特定の観測点$\mathrm{P}$における振幅$U(\mathrm{P})$を\eqref{eq:fresnel_kirchhoff1}または\eqref{eq:fresnel_kirchhoff2}
+に従って求めることに帰着する．その際，スクリーン開口の大きさ(\approx 平均的な直径$d$)に比べて開口中Oから光源$\mathrm{P_0}$と観測点$\mathrm{P}$までの距離$r'$と$r$が十分に大きいと仮定し，球面$\Sigma$上の積分を開口平面上の積分で近似する．
+
+Fig.\ref{df5}において，平面スクリーン上に開口$\mathrm{B}$を設けてその面内に直交座標系$(\xi,\eta)$，それに直交して$\mathrm{z}$をとる．光源$\mathrm{P_0}(x_0,y_0,-z_0)$，観測点$\mathrm{P}(x,y,z)$，開口$\mathrm{B}$上の点$\mathrm{P_0}(\xi,\eta,0)$，
+$\mathrm{P_0P}$と$\mathrm{z}$のなす角を$\delta$とする．$r_0 \gg d$，$r_0' \gg d$とした先の仮定から，$\mathrm{P_0Q}$と$\mathrm{QP}$が$z$軸となす角度を一定値$\delta$と等しいとおくことができる．
+また，被積分関数の分母の$P_QP=r$と$QP=r'$をそれぞれ$P_0Q=r_0$と$OP=r_0'$に等しいとして積分の外に出すことができる．こうして次式が得られる．
+\begin{equation}
+  \label{eq:fresnel_kirchhoff3}
+  U(P) = \frac{\mathrm{U_0}}{i \lambda} \frac{1}{r_0r_0'}\iint g e^{ik(r+r')} d\xi d\eta
+\end{equation}
+ここで，$ik\frac{x_0^2+y_0^2}{2r_0} \ll 1$，$ik\frac{x'^2+y'^2}{2r_0'} \ll 1$，$ik\frac{\xi^2+\eta^2}{2r_0} \ll 1$，$ik\frac{\xi^2+\eta^2}{2r_0'} \ll 1$として，テイラー展開における2次の項が無視できる場合，
+\eqref{eq:fresnel_kirchhoff2}は簡単になり，次式で与えられる．
+\begin{equation}
+  \label{eq:fresnel_kirchhoff4}
+  U(P) = \iint g' e^{-i2\pi(f_x\xi+f_y\eta)} d\xi d\eta
+\end{equation}
+ここで，$g'$，$f_x$，$f_y$はそれぞれ以下の式で与えられる．
+\begin{equation}
+  \label{eq:fresnel_kirchhoff5}
+  g' = \frac{\mathrm{U_0}}{i \lambda} \frac{1}{r_0r_0'} g
+\end{equation}
+\begin{equation}
+  \label{eq:fresnel_kirchhoff6}
+  f_x = \frac{x+x_0}{\lambda r_0}, \quad f_y = \frac{y+y_0}{\lambda r_0}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.6\textwidth]{Diffraction-optics/df5.png}
+  \caption{Coordinate system.}
+  \label{df5}
+\end{figure}
+
+この近軸近似による条件をフラウンホーファー条件やファーフィールド条件，その領域をフラウンホーファー領域と言い，式\eqref{eq:fresnel_kirchhoff4}はフラウンホーファー回折の式という．この式は，定数を除いて開口関数$g$のフーリエ変換
+となっていることに注目したい．
+
+$\xi$，$\eta$の2次の項を無視できないが，それ以上の高次項を無視できる場合は，式\eqref{eq:fresnel_kirchhoff3}は次式に還元する．
+\begin{equation}
+  \label{eq:fresnel_kirchhoff7}
+  U(P) = \frac{\mathrm{U_0}}{i \lambda} \frac{1}{r_0r_0'} e^{ik(r_0+r_0')}\iint g e^{ik(\frac{(x_0-\xi)^2+(y_0-\eta)^2}{2r_0}+\frac{((x-\xi)^2+(y-\eta^2)}{2r_0'})} d\xi d\eta
+\end{equation}
+また，式\eqref{eq:fresnel_kirchhoff7}は，畳み込み積による表現により，
+\begin{equation}
+  \label{eq:fresnel_kirchhoff8}
+  U(P) = G \ast H
+\end{equation}
+\begin{equation}
+\label{eq:fresnel_kirchhoff9}
+G = \frac{U_0}{i \lambda} 
+\frac{1}{r_0 r_0'} 
+e^{ik(r_0+r_0')} 
+g \,
+e^{ i k \frac{(x_0-\xi)^2+(y_0-\eta)^2}{2 r_0} }
+\end{equation}
+\begin{equation}
+\label{eq:fresnel_kirchhoff10}
+H = 
+e^{ i k \frac{(x-\xi)^2+(y-\eta)^2}{2 r_0'} }
+\end{equation}
+とかける．この式が成り立つ領域をフレネル回折の領域，この式をフレネル回折の式という．
+
+フランホーファー回折は開口から十分に離れたところで現れ，回折図形はスクリーンからの距離に比例して相似的に大きくなる．レンズによる点光源の共役像はこの回折図形の強度分布を示す．
+フレネル回折はフラウンホーファー回折よりスクリーンに近いところに現れ，その回折パターンが遮光スクリーンの形状と相似で境界が回折によってぼける領域である．
 
 
 \section{Acousto-Optics}

@@ -1,0 +1,232 @@
+\section{原理}
+
+\subsection{場のモデル}
+
+物体波（被計測波）の複素包絡を
+\begin{equation}
+O(\mathbf r,t)
+\end{equation}
+とする。ここで $\mathbf r=(x,y)$ は撮像面上の空間座標、$t$ は時間である。
+光学搬送周波数成分は包絡に吸収されているものとする。
+
+空間周波数が異なる2本の参照波を
+\begin{align}
+R_1(\mathbf r,t)
+&=
+A_1
+\exp\!\left[
+i\left(
+\mathbf k_1\!\cdot\!\mathbf r
++
+\phi_1
+\right)
+\right],
+\\
+R_2(\mathbf r,t)
+&=
+A_2
+\exp\!\left[
+i\left(
+\mathbf k_2\!\cdot\!\mathbf r
++
+\phi_2
++
+\Omega t
+\right)
+\right]
+\end{align}
+と定義する。
+
+ここで
+
+\begin{itemize}
+\item $\mathbf k_1,\mathbf k_2$：空間周波数キャリアベクトル
+\item $A_1,A_2$：参照波振幅
+\item $\phi_1,\phi_2$：初期位相
+\item $\Omega=2\pi f_m$：参照波2に与える時間角周波数シフト
+\end{itemize}
+
+である。
+
+合成参照波は
+\begin{equation}
+R(\mathbf r,t)=R_1(\mathbf r,t)+R_2(\mathbf r,t)
+\end{equation}
+で与えられる。
+
+\subsection{記録強度}
+
+撮像面で記録される強度分布は
+\begin{equation}
+I(\mathbf r,t)
+=
+\left|
+O(\mathbf r,t)
++
+R_1(\mathbf r,t)
++
+R_2(\mathbf r,t)
+\right|^2
+\end{equation}
+である。
+
+展開すると
+\begin{align}
+I(\mathbf r,t)
+=&
+|O|^2
++
+|R_1|^2
++
+|R_2|^2
+\nonumber
+\\
+&
++
+O R_1^{*}
++
+O^{*}R_1
+\nonumber
+\\
+&
++
+O R_2^{*}
++
+O^{*}R_2
+\nonumber
+\\
+&
++
+R_1R_2^{*}
++
+R_1^{*}R_2
+\end{align}
+となる。
+
+\subsection{干渉項}
+
+物体波と各参照波とのクロス項は
+
+\paragraph{チャネル1（ホモダイン）}
+\begin{equation}
+O(\mathbf r,t)R_1^{*}(\mathbf r,t)
+=
+A_1
+O(\mathbf r,t)
+\exp\!\left[
+-i\left(
+\mathbf k_1\!\cdot\!\mathbf r
++
+\phi_1
+\right)
+\right]
+\end{equation}
+
+\paragraph{チャネル2（ヘテロダイン）}
+\begin{equation}
+O(\mathbf r,t)R_2^{*}(\mathbf r,t)
+=
+A_2
+O(\mathbf r,t)
+\exp\!\left[
+-i\left(
+\mathbf k_2\!\cdot\!\mathbf r
++
+\phi_2
+\right)
+\right]
+\exp(-i\Omega t)
+\end{equation}
+
+となる。
+
+\subsection{三次元周波数領域表現}
+
+三次元フーリエ変換を
+\begin{equation}
+\tilde I(\mathbf q,\omega)
+=
+\mathcal F_{\mathbf r,t}
+\{I(\mathbf r,t)\}
+\end{equation}
+と定義する。
+
+物体波のスペクトルを
+\begin{equation}
+\tilde O(\mathbf q,\omega)
+=
+\mathcal F_{\mathbf r,t}
+\{O(\mathbf r,t)\}
+\end{equation}
+とすると、クロス項は理想的に
+
+\begin{align}
+\tilde I(\mathbf q,\omega)
+&\supset
+A_1
+\tilde O(\mathbf q+\mathbf k_1,\omega),
+\\
+\tilde I(\mathbf q,\omega)
+&\supset
+A_2
+\tilde O(\mathbf q+\mathbf k_2,\omega+\Omega)
+\end{align}
+に現れる。
+
+\subsection{復調操作}
+
+空間復調を
+\begin{equation}
+S_j(\mathbf r,t)
+=
+I(\mathbf r,t)
+\exp\!\left(
++i\mathbf k_j\!\cdot\!\mathbf r
+\right),
+\qquad (j=1,2)
+\end{equation}
+と定義する。
+
+空間ローパスフィルタ $\mathrm{LPF}_{\mathbf r}$ により
+\begin{align}
+\mathrm{LPF}_{\mathbf r}\{S_1\}
+&\approx
+A_1
+O(\mathbf r,t)
+e^{-i\phi_1},
+\\
+\mathrm{LPF}_{\mathbf r}\{S_2\}
+&\approx
+A_2
+O(\mathbf r,t)
+e^{-i\phi_2}
+e^{-i\Omega t}
+\end{align}
+が得られる。
+
+チャネル2について時間復調を行うと
+\begin{equation}
+\hat O_2(\mathbf r,t)
+=
+\mathrm{LPF}_t
+\left\{
+\mathrm{LPF}_{\mathbf r}\{S_2\}
+e^{+i\Omega t}
+\right\}
+\approx
+A_2
+O(\mathbf r,t)
+e^{-i\phi_2}
+\end{equation}
+
+チャネル1は
+\begin{equation}
+\hat O_1(\mathbf r,t)
+=
+\mathrm{LPF}_{\mathbf r}\{S_1\}
+\approx
+A_1
+O(\mathbf r,t)
+e^{-i\phi_1}
+\end{equation}
+となる。
